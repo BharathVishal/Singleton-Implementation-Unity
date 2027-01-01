@@ -16,7 +16,8 @@ Import the package [Unity-Singleton/Package/Unity Singleton.unitypackage](https:
 
 
 ### IDE :
-Unity 6.6 (6000.6.12f1)
+Unity 6.7 LTS (6000.7.1f1)
+
 
 
 
@@ -30,5 +31,5 @@ Unity 6.6 (6000.6.12f1)
 
 &nbsp;
 
-© 2018-2026. Developed by Bharath Vishal G (https://github.com/BharathVishal). Thank you. :slightly_smiling_face:
+© 2018-2027. Developed by Bharath Vishal G (https://github.com/BharathVishal). Thank you. :slightly_smiling_face:
 
