@@ -565,3 +565,24 @@ The following packages were updated:
   com.unity.collab-proxy from version 2.13.6 to 2.14.0
   com.unity.ide.rider from version 3.0.40 to 3.1.0
   com.unity.multiplayer.center from version 2.0.1 to 2.1.0
+
+=== Fri Jan  1 14:02:56 2027
+
+Packages were changed.
+Update Mode: updateDependencies
+
+The following packages were added:
+  com.unity.modules.spritemask@1.0.0
+  com.unity.modules.localizationruntime@1.0.0
+  com.unity.modules.smartstrings@1.0.0
+The following packages were updated:
+  com.unity.collab-proxy from version 2.14.0 to 2.15.0
+  com.unity.ide.rider from version 3.1.0 to 3.1.2
+  com.unity.ide.visualstudio from version 2.0.28 to 2.0.29
+  com.unity.multiplayer.center from version 2.1.0 to 3.0.0
+  com.unity.purchasing from version 5.4.3 to 5.5.1
+  com.unity.render-pipelines.universal from version 17.6.0 to 17.7.0
+  com.unity.test-framework from version 1.8.0 to 1.9.0
+  com.unity.timeline from version 6.6.0 to 6.7.0
+  com.unity.ugui from version 2.6.0 to 2.7.0
+  com.unity.xr.legacyinputhelpers from version 3.0.1 to 6.0.0
